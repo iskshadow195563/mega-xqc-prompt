@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MEGA xQc Prompt",
+    "description": "Adds an xQc-style prompt toolbar above the DSH composer. Quick rewrite runs locally and keeps your wording; AI rewrite sends the draft to your selected DSH model and opens a before/after preview before replacing anything. Explicit limits in the draft take priority over memes, and nothing is sent automatically. Turning the plugin off removes the toolbar and its API route.",
+    "detail": "docs/DETAIL.md"
+  }
+}

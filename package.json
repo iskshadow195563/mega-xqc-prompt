@@ -1,0 +1,76 @@
+{
+  "name": "dsh-mega-xqc-prompt",
+  "version": "0.2.0",
+  "description": "MEGA xQc Prompt: an installable DeepSeek Harness prompt rewriter with instant local rules and an optional, constraint-aware AI preview.",
+  "license": "MIT",
+  "author": "iskshadow195563 and contributors",
+  "homepage": "https://github.com/iskshadow195563/mega-xqc-prompt#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iskshadow195563/mega-xqc-prompt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iskshadow195563/mega-xqc-prompt/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "prompt",
+    "xqc"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "check:build": "node scripts/check-build.mjs",
+    "check:manifest": "node scripts/check-manifest.mjs",
+    "check": "npm run typecheck && npm test && npm run check:build && npm run check:manifest"
+  },
+  "dependencies": {
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/react": "^19.0.0",
+    "esbuild": "0.28.1",
+    "react": "^19.0.0",
+    "typescript": "^5.8.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

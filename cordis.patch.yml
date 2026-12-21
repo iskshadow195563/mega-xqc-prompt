@@ -1,0 +1,11 @@
+- insert:
+    - id: mega-xqc-prompt
+      name: dsh-mega-xqc-prompt
+      config:
+        # provider 與 model 請成對設定；留空會跟隨 DSH 目前的 agentDefaultModel。
+        # provider: your-provider
+        # model: your-model
+        maxTokens: 4096
+        timeoutMs: 60000
+        maxInputChars: 12000
+        maxConcurrentRequests: 2

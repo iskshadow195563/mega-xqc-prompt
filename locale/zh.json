@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MEGA xQc Prompt",
+    "description": "在 DSH 輸入框上方加入 xQc 風格的提示詞工具列。快捷改寫完全在本機執行並保留原文；AI 改寫會把草稿送到你選定的 DSH 模型，先顯示原文／改寫後對照，確認後才替換。原文的明確限制優先於梗，且不會自動送出。關閉插件後工具列與 API 路由會一起移除。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
