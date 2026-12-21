@@ -71,3 +71,12 @@ test('read-only and no-commit constraints do not suppress unrelated memes', () =
   assert.deepEqual(result.appliedMemes, ['swarm', 'rage', 'no_slop'])
   assert.deepEqual(result.warnings, [])
 })
+
+test('Windows drive paths remain verbatim in local rewrites', () => {
+  const engine = new LocalXqcifyEngine()
+  const source = 'Fix C:\\repo\\src\\app.ts login timeout. Read-only; keep the 500ms setting.'
+  const result = engine.rewrite(source, { targetLanguage: 'en', reroll: 3 })
+  assert.ok(result.rewritten.includes('C:\\repo\\src\\app.ts'))
+  assert.ok(result.rewritten.includes('500ms'))
+  assert.ok(isSubsequence(source, result.rewritten))
+})

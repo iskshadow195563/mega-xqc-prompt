@@ -41,11 +41,12 @@ test('suppresses conflicting memes and reports only explicit user choices', () =
 })
 
 test('extracts protected code, URLs, paths, and numeric literals', () => {
-  const source = 'Fix `res.writeHead(200)` in src/host.ts and ./scripts/build.mjs; see https://example.com/a/b?x=1; latency 250ms, 12.5%, v2 uses 4096 tokens.'
+  const source = 'Fix `res.writeHead(200)` in src/host.ts and C:\\repo\\app.ts; see ./scripts/build.mjs and https://example.com/a/b?x=1; latency 250ms, 12.5%, v2 uses 4096 tokens.'
   const tokens = extractProtectedTokens(source)
   for (const expected of [
     '`res.writeHead(200)`',
     'src/host.ts',
+    'C:\\repo\\app.ts',
     './scripts/build.mjs',
     'https://example.com/a/b?x=1',
     '250ms',

@@ -31,4 +31,4 @@ First independent **MEGA xQc Prompt** release for DeepSeek Harness 0.3.x.
 ### Verification
 
 - Added unit, contract, manifest, deterministic-build, and packed-file-list checks.
-- Added GitHub Actions CI on Node 20 and 22.
+- Added cross-platform GitHub Actions CI on macOS, Windows, and Linux with Node 20 and 22.
