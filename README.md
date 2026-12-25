@@ -25,11 +25,11 @@
 在 macOS、Linux 終端機或 Windows PowerShell／命令提示字元執行同一條指令（下列 commit 已經過完整檢查與乾淨 profile 的 GitHub 安裝驗證；本倉庫的提交歷史可在 GitHub 查看）：
 
 ```bash
-dsh plugin --profile desktop add github:iskshadow195563/mega-xqc-prompt#75ae8aaf03f537200eb284e49d01da256a7df1dc
+dsh plugin --profile desktop add github:iskshadow195563/mega-xqc-prompt#e094c19f1126c713b3e5f806928eddf1ad0e9a4b
 ```
 
 或者在 DSH 的插件管理介面（**Plugins → Add plugin**）選擇以 GitHub 規格
-`github:iskshadow195563/mega-xqc-prompt#75ae8aaf03f537200eb284e49d01da256a7df1dc` 安裝。安裝後重新開啟或重新載入 DSH 頁面。
+`github:iskshadow195563/mega-xqc-prompt#e094c19f1126c713b3e5f806928eddf1ad0e9a4b` 安裝。安裝後重新開啟或重新載入 DSH 頁面。
 
 移除插件：
 
@@ -136,7 +136,7 @@ MEGA xQc Prompt is a community-made DeepSeek Harness 0.3.x plugin. It adds a too
 Install from GitHub with a verified commit:
 
 ```bash
-dsh plugin --profile desktop add github:iskshadow195563/mega-xqc-prompt#75ae8aaf03f537200eb284e49d01da256a7df1dc
+dsh plugin --profile desktop add github:iskshadow195563/mega-xqc-prompt#e094c19f1126c713b3e5f806928eddf1ad0e9a4b
 ```
 
 Configuration, privacy details, and limitations are described above. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream attribution and [CHANGELOG.md](CHANGELOG.md) for this release's changes.
