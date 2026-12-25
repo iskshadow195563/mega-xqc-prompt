@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### License
+
+- Relicensed the repository's original work from MIT to MITNC-1.1 (MIT + No Capture, source-available). Upstream-derived material remains under the MIT notices in `THIRD_PARTY_NOTICES.md`.
+
 ## 0.2.0 — 2026-12-21
 
 First independent **MEGA xQc Prompt** release for DeepSeek Harness 0.3.x.

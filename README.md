@@ -3,10 +3,10 @@
 把輸入框裡的普通需求，改寫成充滿 xQc 直播間節奏的提示詞。**快捷改寫完全在本機執行；AI 改寫先給左右對照，確認後才替換草稿。** 這是為 DeepSeek Harness（DSH）0.3.x 製作的獨立、可安裝插件。
 
 [![DSH](https://img.shields.io/badge/DeepSeek_Harness-0.3.x-4d7cfe)](https://github.com/iskshadow195563/mega-xqc-prompt)
-[![License](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ![Local + AI](https://img.shields.io/badge/mode-local_%2B_AI-f59e0b)
 
-> 社群趣味專案，未獲 xQc、DeepSeek 或 OpenAI 官方背書。原始出處與完整 MIT 聲明見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+> 社群趣味專案，未獲 xQc、DeepSeek 或 OpenAI 官方背書。上游原始出處與完整 MIT 授權聲明見 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；本倉庫原創部分以 MITNC-1.1 授權，見 [LICENSE](LICENSE)。
 
 ## 能做什麼
 
@@ -125,8 +125,8 @@ npm run build     # 重建 lib/index.js 與 lib/client.js
 
 ## 授權與出處
 
-- 本倉庫以 [MIT License](LICENSE) 公開發佈。
-- 直接改寫自 [43aquarius/dsh-xqcify](https://github.com/43aquarius/dsh-xqcify)；本地規則、場景與文案的源頭是 [wishlessable/xQcify-for-Codex](https://github.com/wishlessable/xQcify-for-Codex)。兩個上游的完整 MIT 聲明均已收錄於 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 本倉庫原創部分以 [MITNC-1.1（MIT + No Capture）](LICENSE) 公開發佈；這是 source-available 授權，不是 OSI 認可的開源授權。完整條款見 [LICENSE](LICENSE)。
+- 直接改寫自 [43aquarius/dsh-xqcify](https://github.com/43aquarius/dsh-xqcify)；本地規則、場景與文案的源頭是 [wishlessable/xQcify-for-Codex](https://github.com/wishlessable/xQcify-for-Codex)。上游衍生部分仍依其 MIT 授權，不因本倉庫新增的 MITNC-1.1 而改變；兩個上游的完整 MIT 聲明均保留於 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - 圖示與功能插圖為本倉庫原創，不含第三方品牌資產。
 
 ## English quick start

@@ -2,7 +2,7 @@
   "name": "dsh-mega-xqc-prompt",
   "version": "0.2.0",
   "description": "MEGA xQc Prompt: an installable DeepSeek Harness prompt rewriter with instant local rules and an optional, constraint-aware AI preview.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "iskshadow195563 and contributors",
   "homepage": "https://github.com/iskshadow195563/mega-xqc-prompt#readme",
   "repository": {

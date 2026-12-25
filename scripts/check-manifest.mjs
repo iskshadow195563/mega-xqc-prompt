@@ -12,7 +12,7 @@ const exists = (relative) => {
 }
 
 assert(pkg.name === 'dsh-mega-xqc-prompt', 'unexpected package name')
-assert(pkg.license === 'MIT', 'package license must be MIT')
+assert(pkg.license === 'SEE LICENSE IN LICENSE', 'package license must point at the LICENSE file')
 assert(pkg.engines?.dsh === '^0.3.0-rc.4', 'engines.dsh must pin the supported 0.3 line with the running prerelease lower bound')
 assert(pkg.engines?.node === '>=20', 'engines.node must require Node 20 or newer')
 assert(pkg.dsh?.bundle?.patch === './cordis.patch.yml', 'missing dsh.bundle.patch')
@@ -48,7 +48,7 @@ assert(!patch.includes('dsh-xqcify'), 'patch still references the old package na
 for (const required of ['LICENSE', 'THIRD_PARTY_NOTICES.md', 'README.md', 'CHANGELOG.md', 'lib/index.js', 'lib/client.js']) {
   assert(exists(required), `missing required release file: ${required}`)
 }
-assert(readFileSync(resolve(root, 'LICENSE'), 'utf8').includes('MIT License'), 'LICENSE is not MIT text')
+assert(readFileSync(resolve(root, 'LICENSE'), 'utf8').includes('MIT + No Capture License (MITNC-1.1)'), 'LICENSE is not MITNC-1.1 text')
 const notices = readFileSync(resolve(root, 'THIRD_PARTY_NOTICES.md'), 'utf8')
 assert(notices.includes('43aquarius') && notices.includes('wishlessable'), 'third-party notices must cover both upstream projects')
 const client = readFileSync(resolve(root, 'lib/client.js'), 'utf8')
@@ -61,7 +61,10 @@ const packed = spawnSync('npm', ['pack', '--dry-run', '--json', '--ignore-script
   shell: process.platform === 'win32',
 })
 assert(packed.status === 0, `npm pack --dry-run failed: ${packed.stderr}`)
-const packInfo = JSON.parse(packed.stdout)[0]
+const packOutput = JSON.parse(packed.stdout)
+// npm <= 11 returns an array; npm 12 returns an object keyed by package name.
+const packInfo = Array.isArray(packOutput) ? packOutput[0] : Object.values(packOutput)[0]
+assert(packInfo && Array.isArray(packInfo.files), 'npm pack output did not include a file list')
 const paths = new Set(packInfo.files.map((file) => file.path))
 for (const required of [
   'package.json', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'README.md', 'CHANGELOG.md', 'icon.svg',

@@ -2,7 +2,7 @@
 
 MEGA xQc Prompt is an independent, community-made DSH plugin. It is not endorsed by xQc, DeepSeek, OpenAI, or the upstream authors.
 
-This repository is a substantially revised and expanded derivative of two MIT-licensed projects. Both copyright notices and license texts are reproduced below and remain part of the distributed package.
+This repository is a substantially revised and expanded derivative of two MIT-licensed projects. Both copyright notices and license texts are reproduced below and remain part of the distributed package. Upstream-derived material stays under those MIT terms; the original additions in this repository are released under MITNC-1.1 (see `LICENSE`). The notices below are kept verbatim.
 
 ## 1. `43aquarius/dsh-xqcify`
 
@@ -40,7 +40,7 @@ SOFTWARE.
 - Source: <https://github.com/wishlessable/xQcify-for-Codex>
 - Reviewed commit: `ebd372d29cec466e88409ed90630b156a6870e55` (2026-12-16)
 - The local scene bank, span protection, constraint extraction, quantity-aware reactions, and xQc cadence/STT material originate in this project and were adapted into TypeScript by the DSH port above.
-- MEGA xQc Prompt keeps the MIT license and attribution while adding DSH-native integration, constraint-safe meme suppression, bilingual metadata, and stricter data handling.
+- MEGA xQc Prompt keeps the upstream MIT license and attribution for the material derived from this project while adding DSH-native integration, constraint-safe meme suppression, bilingual metadata, and stricter data handling. The repository's original additions are licensed under MITNC-1.1.
 
 ```text
 MIT License
